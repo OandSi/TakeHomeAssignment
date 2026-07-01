@@ -3,7 +3,7 @@
 ### 🧠 Objective
 
 Copy this repository and build a small REST API that can **activate WiFi for a customer**.
-![Uploading image.png…]()
+![github](docs/Github-Use-public-template.png)
 
 ### 📘 Background
 
